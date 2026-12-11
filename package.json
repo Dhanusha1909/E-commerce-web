@@ -1,0 +1,11 @@
+{
+  "name": "fullstack-shop",
+  "version": "1.0.0",
+  "type": "module",
+  "engines": { "node": ">=20.6" },
+  "scripts": {
+    "setup": "node --env-file=.env src/setup.js",
+    "start": "node --env-file=.env src/server.js"
+  },
+  "dependencies": { "bcryptjs": "^2.4.3", "express": "^5.1.0", "jsonwebtoken": "^9.0.2", "pg": "^8.13.0" }
+}
